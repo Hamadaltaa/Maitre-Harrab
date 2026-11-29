@@ -1,0 +1,1196 @@
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maître Harrab Sâadia — Avocate au Barreau de Casablanca</title>
+  <meta name="description" content="Cabinet de Maître Harrab Sâadia, Avocate au Barreau de Casablanca. 30 ans d'expérience dans le Grand Casablanca en droit de la famille, droit des affaires, droit pénal et droit du travail. Consultations en arabe et en français." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F7F3EC',
+            sand: '#EBE4D8',
+            'light-gray': '#E0D9CB',
+            anthracite: '#2C2823',
+            'soft-black': '#171410',
+            warm: '#A8763F',
+            gold: '#D8BC8F',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cream: #F7F3EC;
+      --sand: #EBE4D8;
+      --light-gray: #E0D9CB;
+      --anthracite: #2C2823;
+      --soft-black: #171410;
+      --warm: #A8763F;
+      --gold: #D8BC8F;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--cream);
+      color: var(--anthracite);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    section[id] {
+      scroll-margin-top: 90px;
+    }
+
+    ::selection {
+      background: var(--anthracite);
+      color: var(--cream);
+    }
+
+    /* ---------- Reveal on scroll ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.85s cubic-bezier(0.5, 0, 0, 1), transform 0.85s cubic-bezier(0.5, 0, 0, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- Card ---------- */
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--light-gray);
+      border-radius: 1.25rem;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 24px 48px -20px rgba(23, 20, 16, 0.25);
+      border-color: var(--warm);
+    }
+
+    .domain-card {
+      background: #FAF7F2;
+      border: 1px solid var(--light-gray);
+      border-radius: 1.35rem;
+      transition: all 0.35s ease;
+    }
+
+    .domain-card:hover {
+      border-color: var(--warm);
+      box-shadow: 0 22px 44px -22px rgba(23, 20, 16, 0.22);
+    }
+
+    /* ---------- Buttons ---------- */
+    .btn-primary {
+      background: var(--anthracite);
+      color: var(--cream);
+      border-radius: 0.85rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 12px 26px -12px rgba(23, 20, 16, 0.5);
+    }
+
+    .btn-primary:hover {
+      background: var(--soft-black);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px -14px rgba(23, 20, 16, 0.6);
+    }
+
+    .btn-warm {
+      background: var(--warm);
+      color: var(--cream);
+      border-radius: 0.85rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 12px 26px -12px rgba(168, 118, 63, 0.55);
+    }
+
+    .btn-warm:hover {
+      background: #926534;
+      transform: translateY(-2px);
+    }
+
+    .btn-cream {
+      background: var(--cream);
+      color: var(--anthracite);
+      border-radius: 0.85rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 12px 26px -12px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-cream:hover {
+      background: #FFFDF8;
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px -14px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--anthracite);
+      color: var(--anthracite);
+      background: transparent;
+      border-radius: 0.85rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--anthracite);
+      color: var(--cream);
+    }
+
+    /* ---------- Inputs ---------- */
+    .form-input {
+      width: 100%;
+      background-color: #FCF9F4;
+      border: 1px solid var(--light-gray);
+      border-radius: 0.75rem;
+      padding: 0.85rem 1rem;
+      color: var(--anthracite);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+      outline: none;
+    }
+
+    .form-input:focus {
+      border-color: var(--warm);
+      box-shadow: 0 0 0 3px rgba(168, 118, 63, 0.15);
+      background-color: #FFFFFF;
+    }
+
+    /* ---------- Decorative ---------- */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      pointer-events: none;
+    }
+
+    .ornament-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--warm), transparent);
+    }
+
+    .nav-link.active-link {
+      color: var(--warm);
+      font-weight: 600;
+    }
+
+    /* ---------- Modal ---------- */
+    .modal-backdrop {
+      backdrop-filter: blur(6px);
+      background-color: rgba(23, 20, 16, 0.65);
+    }
+
+    /* ---------- Scrollbar ---------- */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--sand);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B9AF9C;
+      border-radius: 6px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--anthracite);
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+
+  <!-- ==================== TOP INFO BAR ==================== -->
+  <div class="hidden lg:block bg-soft-black text-cream/80 text-xs border-b border-cream/10">
+    <div class="max-w-7xl mx-auto px-8 h-10 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-2">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          Intersection Rue Agadir &amp; Rue Mustapha El Maâni — Casablanca
+        </span>
+        <span class="text-cream/30">|</span>
+        <span class="flex items-center gap-2">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          Lundi – Vendredi : 08h00 à 17h00
+        </span>
+      </div>
+      <div class="flex items-center gap-5">
+        <span class="inline-flex items-center gap-1.5 text-gold font-medium">
+          <span>العربية</span>
+          <span class="text-cream/40">•</span>
+          <span>Français</span>
+        </span>
+        <a href="tel:0602919966" class="flex items-center gap-1.5 text-cream hover:text-gold transition-colors font-medium">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          06 02 91 99 66
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="sticky top-0 inset-x-0 z-50 bg-cream/95 backdrop-blur-md border-b border-light-gray/90">
+    <div class="max-w-7xl mx-auto px-5 md:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#accueil" class="flex items-center gap-3.5 group">
+          <div class="w-11 h-11 rounded-xl bg-anthracite flex items-center justify-center group-hover:bg-warm transition-colors shadow-sm">
+            <!-- Justice Scales Icon -->
+            <svg class="w-6 h-6 text-cream" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7 0h14M5 7l7-2 7 2M5 7l-2.5 6a2.5 2.5 0 005 0L5 7zm14 0l-2.5 6a2.5 2.5 0 005 0L19 7z"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="brand block text-2xl md:text-[1.65rem] text-anthracite leading-none">Harrab Sâadia</span>
+            <span class="block text-[11px] uppercase tracking-[0.22em] text-warm font-medium mt-1">Avocate • Casablanca</span>
+          </div>
+        </a>
+
+        <!-- Desktop links -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="#accueil" class="nav-link text-sm font-medium text-anthracite/80 hover:text-anthracite transition-colors">Accueil</a>
+          <a href="#cabinet" class="nav-link text-sm font-medium text-anthracite/80 hover:text-anthracite transition-colors">Le Cabinet</a>
+          <a href="#competences" class="nav-link text-sm font-medium text-anthracite/80 hover:text-anthracite transition-colors">Domaines de compétence</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-anthracite/80 hover:text-anthracite transition-colors">Contact &amp; Accès</a>
+          <a href="#mentions-legales" class="nav-link text-sm font-medium text-anthracite/80 hover:text-anthracite transition-colors">Mentions légales</a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:0602919966" class="hidden xl:inline-flex items-center gap-2 text-sm font-medium text-anthracite/80 hover:text-warm transition-colors px-3 py-2">
+            <svg class="w-4 h-4 text-warm" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            06 02 91 99 66
+          </a>
+          <a href="#contact" class="btn-primary px-5 py-2.5 text-sm inline-flex items-center gap-2">
+            Prendre rendez-vous
+          </a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button id="menu-btn" class="lg:hidden p-2.5 rounded-lg text-anthracite hover:bg-light-gray/70 transition-colors" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path id="menu-path" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-light-gray/80 bg-cream px-5 pb-6 pt-4 space-y-2 shadow-xl">
+      <a href="#accueil" class="block py-2.5 font-medium text-anthracite/85 hover:text-warm transition-colors">Accueil</a>
+      <a href="#cabinet" class="block py-2.5 font-medium text-anthracite/85 hover:text-warm transition-colors">Le Cabinet / L'Avocate</a>
+      <a href="#competences" class="block py-2.5 font-medium text-anthracite/85 hover:text-warm transition-colors">Domaines de compétence</a>
+      <a href="#contact" class="block py-2.5 font-medium text-anthracite/85 hover:text-warm transition-colors">Contact &amp; Plan d'accès</a>
+      <a href="#mentions-legales" class="block py-2.5 font-medium text-anthracite/85 hover:text-warm transition-colors">Mentions légales &amp; Confidentialité</a>
+      <div class="pt-3 border-t border-light-gray flex flex-col sm:flex-row gap-3">
+        <a href="tel:0602919966" class="btn-outline flex-1 text-center py-3 text-sm">Appeler le 06 02 91 99 66</a>
+        <a href="#contact" class="btn-primary flex-1 text-center py-3 text-sm">Nous contacter</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 1. ACCUEIL (HERO) ==================== -->
+  <section id="accueil" class="relative pt-14 md:pt-24 pb-20 md:pb-28 px-5 overflow-hidden">
+    <div class="blob -top-24 -left-24 w-96 h-96 bg-sand/90"></div>
+    <div class="blob -bottom-32 -right-24 w-[28rem] h-[28rem] bg-light-gray/80"></div>
+
+    <div class="max-w-7xl mx-auto relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <!-- Left column -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="reveal inline-flex items-center gap-2.5 px-4 py-2 mb-7 text-xs sm:text-sm font-medium rounded-full bg-white/80 border border-light-gray text-anthracite/85 shadow-sm">
+            <span class="flex w-2 h-2 rounded-full bg-warm"></span>
+            Avocate au Barreau de Casablanca • Grand Casablanca
+          </div>
+
+          <p class="reveal text-sm uppercase tracking-[0.28em] text-warm font-semibold mb-3" style="transition-delay:60ms">
+            Cabinet d'Avocat — Casablanca
+          </p>
+
+          <h1 class="reveal text-5xl sm:text-6xl md:text-7xl leading-[1.04] text-anthracite mb-6" style="transition-delay:110ms">
+            Maître <span class="italic font-normal text-warm">Harrab Sâadia</span>
+          </h1>
+
+          <p class="reveal text-xl md:text-2xl font-serif italic text-anthracite/80 mb-5" style="transition-delay:150ms">
+            Avocate à Casablanca — Défense, Conseil &amp; Représentation en Justice
+          </p>
+
+          <p class="reveal max-w-2xl mx-auto lg:mx-0 text-base md:text-lg leading-relaxed text-anthracite/70" style="transition-delay:190ms">
+            Forte de <strong>30 années d'expérience</strong> au service des particuliers et des entreprises dans tout le <strong>Grand Casablanca</strong>, Maître Harrab Sâadia vous accompagne avec rigueur, humanité et confidentialité, en <strong>arabe</strong> comme en <strong>français</strong>.
+          </p>
+
+          <div class="reveal flex flex-col sm:flex-row justify-center lg:justify-start gap-4 mt-9" style="transition-delay:240ms">
+            <a href="#contact" class="btn-primary px-8 py-4 text-base inline-flex items-center justify-center gap-2.5">
+              <span>Prendre contact</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+              </svg>
+            </a>
+            <a href="tel:0602919966" class="btn-outline px-7 py-4 text-base inline-flex items-center justify-center gap-2.5">
+              <svg class="w-4 h-4 text-warm" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              06 02 91 99 66
+            </a>
+          </div>
+
+          <!-- Quick trust badges -->
+          <div class="reveal grid grid-cols-3 gap-4 pt-10 mt-10 border-t border-light-gray max-w-xl mx-auto lg:mx-0" style="transition-delay:300ms">
+            <div>
+              <p class="font-serif text-3xl md:text-4xl font-semibold text-anthracite">30 ans</p>
+              <p class="text-xs uppercase tracking-wider text-anthracite/55 mt-1">D'expérience</p>
+            </div>
+            <div>
+              <p class="font-serif text-3xl md:text-4xl font-semibold text-anthracite">AR / FR</p>
+              <p class="text-xs uppercase tracking-wider text-anthracite/55 mt-1">Arabe &amp; Français</p>
+            </div>
+            <div>
+              <p class="font-serif text-3xl md:text-4xl font-semibold text-anthracite">08h–17h</p>
+              <p class="text-xs uppercase tracking-wider text-anthracite/55 mt-1">Sur rendez-vous</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: Elegant Architectural Cabinet Card -->
+        <div class="lg:col-span-5 reveal" style="transition-delay:220ms">
+          <div class="relative">
+            <div class="absolute -inset-3 bg-gradient-to-tr from-sand via-light-gray to-cream rounded-3xl blur-xl opacity-80"></div>
+            <div class="relative rounded-3xl bg-anthracite text-cream p-8 md:p-10 shadow-2xl border border-anthracite/10 overflow-hidden">
+              <!-- Subtle corner ornament -->
+              <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full border border-gold/20 pointer-events-none"></div>
+              <div class="absolute -top-10 -right-10 w-36 h-36 rounded-full border border-gold/15 pointer-events-none"></div>
+
+              <div class="flex items-center justify-between pb-6 border-b border-cream/15">
+                <div>
+                  <p class="text-xs uppercase tracking-[0.25em] text-gold">Barreau de Casablanca</p>
+                  <h2 class="text-2xl md:text-3xl text-cream mt-1">Cabinet Harrab Sâadia</h2>
+                </div>
+                <div class="w-12 h-12 rounded-2xl bg-cream/10 border border-cream/15 flex items-center justify-center text-gold shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7 0h14M5 7l7-2 7 2M5 7l-2.5 6a2.5 2.5 0 005 0L5 7zm14 0l-2.5 6a2.5 2.5 0 005 0L19 7z"/>
+                  </svg>
+                </div>
+              </div>
+
+              <blockquote class="font-serif italic text-xl md:text-2xl leading-relaxed text-cream/90 my-7">
+                « Chaque dossier mérite une écoute attentive, une stratégie juridique sur mesure et une défense sans compromis. »
+              </blockquote>
+
+              <div class="space-y-4 text-sm text-cream/80 pt-4 border-t border-cream/15">
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                  <div>
+                    <p class="font-medium text-cream">Adresse du Cabinet</p>
+                    <p class="text-cream/65 mt-0.5">Intersection Rue Agadir et Rue Mustapha El Maâni, Casablanca</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                  <div>
+                    <p class="font-medium text-cream">Horaires d'ouverture</p>
+                    <p class="text-cream/65 mt-0.5">De 08h00 à 17h00 (Lundi au Vendredi)</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                  </svg>
+                  <div>
+                    <p class="font-medium text-cream">Langues de travail</p>
+                    <p class="text-cream/65 mt-0.5">Arabe (العربية) &amp; Français — Conseil, rédaction et plaidoirie</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-cream/15 flex items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase tracking-wider text-cream/50 block">Ligne directe</span>
+                  <a href="tel:0602919966" class="font-serif text-2xl text-gold hover:text-cream transition-colors">06 02 91 99 66</a>
+                </div>
+                <a href="#contact" class="btn-cream px-5 py-3 text-sm">Contacter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. LE CABINET / L'AVOCATE ==================== -->
+  <section id="cabinet" class="py-20 md:py-28 px-5 bg-sand/70 border-y border-light-gray">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Presentation -->
+        <div class="lg:col-span-6 reveal">
+          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-warm mb-3">Le Cabinet &amp; L'Avocate</p>
+          <h2 class="text-4xl md:text-5xl text-anthracite leading-tight">
+            Trente ans de pratique juridique au cœur du <span class="italic text-warm">Grand Casablanca</span>
+          </h2>
+          <div class="w-20 h-0.5 bg-warm my-6"></div>
+
+          <div class="space-y-4 text-anthracite/75 leading-relaxed text-base md:text-lg">
+            <p>
+              Inscrite au Barreau de Casablanca, <strong>Maître Harrab Sâadia</strong> exerce la profession d'avocate depuis plus de <strong>30 ans</strong>. Son cabinet, idéalement situé à l'intersection de la rue Agadir et du boulevard Mustapha El Maâni à Casablanca, accueille aussi bien les particuliers que les professionnels et dirigeants d'entreprise.
+            </p>
+            <p>
+              Intervenant devant l'ensemble des juridictions du <strong>Grand Casablanca</strong> (Tribunal de Première Instance, Tribunal de la Famille, Tribunal de Commerce, Tribunal Administratif et Cour d'Appel) ainsi que sur le territoire national, le cabinet privilégie une approche pragmatique alliant résolution amiable lorsque cela est opportun et défense ferme au contentieux.
+            </p>
+            <p>
+              Parfaitement bilingue, Maître Harrab Sâadia assure les consultations, la rédaction d'actes juridiques, les négociations et les plaidoiries en <strong>langue arabe</strong> et en <strong>langue française</strong>, garantissant à chaque client une compréhension limpide des enjeux et procédures de son dossier.
+            </p>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <span class="px-4 py-2 rounded-full bg-cream border border-light-gray text-xs font-semibold uppercase tracking-wider text-anthracite">Secret professionnel absolu</span>
+            <span class="px-4 py-2 rounded-full bg-cream border border-light-gray text-xs font-semibold uppercase tracking-wider text-anthracite">Suivi personnalisé</span>
+            <span class="px-4 py-2 rounded-full bg-cream border border-light-gray text-xs font-semibold uppercase tracking-wider text-anthracite">Transparence des honoraires</span>
+          </div>
+        </div>
+
+        <!-- 3 Pillars Cards -->
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <article class="reveal card p-7 sm:col-span-2" style="transition-delay:80ms">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+              <div class="w-14 h-14 rounded-2xl bg-anthracite text-cream flex items-center justify-center shrink-0 font-serif text-2xl">
+                30+
+              </div>
+              <div>
+                <h3 class="text-2xl text-anthracite">30 ans d'expérience éprouvée</h3>
+                <p class="text-anthracite/65 mt-1.5 leading-relaxed text-sm md:text-base">
+                  Trois décennies de maîtrise des procédures judiciaires marocaines, de jurisprudence et de stratégie contentieuse au bénéfice direct de vos droits et intérêts.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal card p-7" style="transition-delay:160ms">
+            <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-warm mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl text-anthracite">Grand Casablanca</h3>
+            <p class="text-anthracite/65 mt-2 leading-relaxed text-sm">
+              Présence quotidienne auprès des tribunaux de Casablanca, Mohammédia, Nouaceur, Médiouna, Bouskoura et Berrechid pour une réactivité optimale.
+            </p>
+          </article>
+
+          <article class="reveal card p-7" style="transition-delay:240ms">
+            <div class="w-12 h-12 rounded-xl bg-sand flex items-center justify-center text-warm mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl text-anthracite">Arabe &amp; Français</h3>
+            <p class="text-anthracite/65 mt-2 leading-relaxed text-sm">
+              Accueil, conseil juridique et rédaction contractuelle ou procédurale en arabe et en français, adaptés aux résidents marocains, MRE et investisseurs étrangers.
+            </p>
+          </article>
+
+          <article class="reveal rounded-2xl bg-anthracite text-cream p-7 sm:col-span-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5" style="transition-delay:300ms">
+            <div>
+              <p class="text-xs uppercase tracking-[0.22em] text-gold">Engagements déontologiques</p>
+              <h3 class="text-2xl text-cream mt-1">Indépendance, Loyauté &amp; Confidentialité</h3>
+              <p class="text-sm text-cream/70 mt-1">Un interlocuteur unique qui vous informe à chaque étape clé de votre procédure.</p>
+            </div>
+            <a href="#competences" class="btn-cream px-5 py-3 text-sm shrink-0">Voir nos domaines</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. DOMAINES DE COMPÉTENCE ==================== -->
+  <section id="competences" class="py-20 md:py-28 px-5">
+    <div class="max-w-7xl mx-auto">
+      <div class="reveal text-center max-w-3xl mx-auto mb-16">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-warm mb-3">Domaines de compétence</p>
+        <h2 class="text-4xl md:text-5xl text-anthracite">
+          Une expertise structurée par <span class="italic text-warm">domaine de droit</span>
+        </h2>
+        <p class="text-anthracite/65 text-base md:text-lg mt-4">
+          Le cabinet intervient tant en conseil préventif qu'en contentieux judiciaire dans les matières essentielles du droit privé, pénal et économique.
+        </p>
+      </div>
+
+      <!-- Quick anchor pills for domains -->
+      <div class="reveal flex flex-wrap justify-center gap-2.5 mb-12">
+        <a href="#domaine-famille" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand/80 hover:bg-anthracite hover:text-cream transition-colors">01. Droit de la Famille</a>
+        <a href="#domaine-affaires" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand/80 hover:bg-anthracite hover:text-cream transition-colors">02. Droit des Affaires</a>
+        <a href="#domaine-penal" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand/80 hover:bg-anthracite hover:text-cream transition-colors">03. Droit Pénal</a>
+        <a href="#domaine-travail" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand/80 hover:bg-anthracite hover:text-cream transition-colors">04. Droit du Travail</a>
+        <a href="#domaine-immobilier" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sand/80 hover:bg-anthracite hover:text-cream transition-colors">05. Droit Immobilier &amp; Civil</a>
+      </div>
+
+      <!-- Clear dedicated sections per domain -->
+      <div class="space-y-8">
+
+        <!-- DOMAINE 1 : FAMILLE -->
+        <article id="domaine-famille" class="reveal domain-card p-7 md:p-10 scroll-mt-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-11 h-11 rounded-xl bg-anthracite text-cream flex items-center justify-center font-serif text-lg">01</span>
+                <span class="text-xs uppercase tracking-[0.22em] text-warm font-semibold">Moudawana &amp; Statut Personnel</span>
+              </div>
+              <h3 class="text-3xl md:text-4xl text-anthracite">Droit de la Famille</h3>
+              <p class="text-anthracite/70 mt-3 leading-relaxed">
+                Accompagnement humain et confidentiel dans toutes les étapes délicates de la vie familiale, au Maroc comme pour les Marocains Résidant à l'Étranger (MRE).
+              </p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:pl-6 lg:border-l border-light-gray">
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Divorce &amp; Séparation</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Divorce par consentement mutuel, divorce pour discorde (Chiqâq) et procédures contradictoires.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Garde d'enfants &amp; Pension</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Hadana, droit de visite, fixation et révision de la pension alimentaire (Nafaqa).</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Successions &amp; Héritage</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Liquidation successorale, partage amiable ou judiciaire d'indivision, testaments.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Exequatur &amp; État civil</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Reconnaissance des jugements étrangers au Maroc, mariage mixte, filiation et kafala.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DOMAINE 2 : AFFAIRES -->
+        <article id="domaine-affaires" class="reveal domain-card p-7 md:p-10 scroll-mt-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-11 h-11 rounded-xl bg-anthracite text-cream flex items-center justify-center font-serif text-lg">02</span>
+                <span class="text-xs uppercase tracking-[0.22em] text-warm font-semibold">Entreprises &amp; Commerce</span>
+              </div>
+              <h3 class="text-3xl md:text-4xl text-anthracite">Droit des Affaires &amp; Commercial</h3>
+              <p class="text-anthracite/70 mt-3 leading-relaxed">
+                Sécurisation juridique des activités commerciales et défense des intérêts des sociétés, commerçants et dirigeants devant les juridictions commerciales de Casablanca.
+              </p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:pl-6 lg:border-l border-light-gray">
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Contrats commerciaux</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Rédaction, audit et négociation de contrats d'affaires, partenariats, distribution et prestations.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Recouvrement de créances</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Mises en demeure, injonctions de payer, saisies conservatoires et exécution forcée d'effets de commerce.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Vie des sociétés &amp; Associés</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Constitution, modifications statutaires, conflits entre associés et responsabilité des dirigeants.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Fonds de commerce &amp; Baux</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Baux commerciaux, renouvellement, éviction, cession et nantissement de fonds de commerce.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DOMAINE 3 : PÉNAL -->
+        <article id="domaine-penal" class="reveal domain-card p-7 md:p-10 scroll-mt-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-11 h-11 rounded-xl bg-anthracite text-cream flex items-center justify-center font-serif text-lg">03</span>
+                <span class="text-xs uppercase tracking-[0.22em] text-warm font-semibold">Défense Pénale &amp; Victimes</span>
+              </div>
+              <h3 class="text-3xl md:text-4xl text-anthracite">Droit Pénal</h3>
+              <p class="text-anthracite/70 mt-3 leading-relaxed">
+                Assistance rigoureuse tant pour les personnes mises en cause que pour les victimes constituées parties civiles, à chaque phase de la procédure pénale.
+              </p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:pl-6 lg:border-l border-light-gray">
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Enquête &amp; Instruction</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Assistance devant le Parquet, le juge d'instruction et la chambre correctionnelle ou criminelle.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Droit pénal des affaires</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Émission de chèques sans provision, escroquerie, abus de confiance, faux et usage de faux, abus de biens sociaux.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Constitution de partie civile</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Rédaction de plaintes directes, représentation des victimes et obtention de dommages et intérêts.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Accidents &amp; Préjudice corporel</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Délits routiers, expertises médicales et indemnisation intégrale des victimes d'accidents.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DOMAINE 4 : TRAVAIL -->
+        <article id="domaine-travail" class="reveal domain-card p-7 md:p-10 scroll-mt-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-11 h-11 rounded-xl bg-anthracite text-cream flex items-center justify-center font-serif text-lg">04</span>
+                <span class="text-xs uppercase tracking-[0.22em] text-warm font-semibold">Code du Travail Marocain</span>
+              </div>
+              <h3 class="text-3xl md:text-4xl text-anthracite">Droit du Travail &amp; Social</h3>
+              <p class="text-anthracite/70 mt-3 leading-relaxed">
+                Conseil et défense des employeurs comme des salariés et cadres dans la gestion des relations individuelles et collectives de travail.
+              </p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:pl-6 lg:border-l border-light-gray">
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Licenciement &amp; Rupture</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Licenciement abusif ou disciplinaire, procédure d'écoute, calcul des indemnités légales et dommages.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Contrats de travail</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Rédaction et sécurisation de CDI, CDD, contrats cadres, clauses de confidentialité et non-concurrence.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Négociation &amp; Conciliation</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Protocoles transactionnels, assistance devant l'Inspection du Travail et accords de départ négocié.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Accidents du travail &amp; CNSS</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Contentieux social, maladies professionnelles, déclarations et litiges relatifs à la protection sociale.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DOMAINE 5 : IMMOBILIER & CIVIL -->
+        <article id="domaine-immobilier" class="reveal domain-card p-7 md:p-10 scroll-mt-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-11 h-11 rounded-xl bg-anthracite text-cream flex items-center justify-center font-serif text-lg">05</span>
+                <span class="text-xs uppercase tracking-[0.22em] text-warm font-semibold">Patrimoine &amp; Obligations</span>
+              </div>
+              <h3 class="text-3xl md:text-4xl text-anthracite">Droit Immobilier &amp; Droit Civil</h3>
+              <p class="text-anthracite/70 mt-3 leading-relaxed">
+                Protection de votre patrimoine immobilier et défense de vos droits civils et contractuels devant les juridictions compétentes.
+              </p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:pl-6 lg:border-l border-light-gray">
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Baux d'habitation &amp; Loyers</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Impayés de loyers, procédures d'expulsion, congé pour reprise et révision locative.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Propriété &amp; Conservation foncière</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Litiges fonciers, prénotations, ventes immobilières (VEFA), copropriété et troubles de voisinage.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Responsabilité civile</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Inexécution contractuelle, réparation des préjudices matériels et moraux, assurances.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-light-gray/70">
+                <h4 class="text-xl text-anthracite">Référés &amp; Expertises</h4>
+                <p class="text-sm text-anthracite/65 mt-1">Procédures d'urgence, désignation d'experts judiciaires et mesures conservatoires.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BANNER RENDEZ-VOUS ==================== -->
+  <section class="py-16 px-5 bg-anthracite text-cream">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+      <div class="reveal">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Consultation juridique à Casablanca</p>
+        <h2 class="text-3xl md:text-4xl text-cream">Besoin d'un avis éclairé sur votre situation ?</h2>
+        <p class="text-cream/70 mt-2 max-w-2xl">
+          Le cabinet vous reçoit du lundi au vendredi de <strong>08h00 à 17h00</strong> pour analyser votre dossier en toute confidentialité.
+        </p>
+      </div>
+      <div class="reveal flex flex-col sm:flex-row gap-4 shrink-0">
+        <a href="tel:0602919966" class="btn-warm px-7 py-4 text-base inline-flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          06 02 91 99 66
+        </a>
+        <a href="#contact" class="btn-cream px-7 py-4 text-base text-center">Écrire au cabinet</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CONTACT, FORMULAIRE & PLAN ==================== -->
+  <section id="contact" class="py-20 md:py-28 px-5 bg-sand/50">
+    <div class="max-w-7xl mx-auto">
+      <div class="reveal text-center max-w-3xl mx-auto mb-16">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-warm mb-3">Contact &amp; Accès</p>
+        <h2 class="text-4xl md:text-5xl text-anthracite">
+          Contacter le Cabinet <span class="italic text-warm">Harrab Sâadia</span>
+        </h2>
+        <p class="text-anthracite/65 text-base md:text-lg mt-4">
+          Prenez rendez-vous par téléphone ou adressez-nous votre demande via le formulaire ci-dessous.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Coordonnées + Plan -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <!-- Info box -->
+          <div class="card p-7 md:p-8 space-y-6">
+            <h3 class="text-2xl md:text-3xl text-anthracite border-b border-light-gray pb-4">Coordonnées du Cabinet</h3>
+
+            <!-- Adresse -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sand flex items-center justify-center text-warm shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-anthracite/50 font-semibold">Adresse</p>
+                <p class="text-base font-medium text-anthracite mt-1">
+                  Intersection Rue Agadir et Rue Mustapha El Maâni
+                </p>
+                <p class="text-sm text-anthracite/65">Casablanca — Grand Casablanca, Maroc</p>
+              </div>
+            </div>
+
+            <!-- Téléphone -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sand flex items-center justify-center text-warm shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-anthracite/50 font-semibold">Téléphone</p>
+                <a href="tel:0602919966" class="font-serif text-2xl font-semibold text-anthracite hover:text-warm transition-colors block mt-0.5">
+                  06 02 91 99 66
+                </a>
+                <p class="text-xs text-anthracite/60">Appels directs aux heures d'ouverture</p>
+              </div>
+            </div>
+
+            <!-- Horaires -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sand flex items-center justify-center text-warm shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-anthracite/50 font-semibold">Horaires de réception</p>
+                <p class="text-base font-medium text-anthracite mt-1">8h00 à 17h00</p>
+                <p class="text-sm text-anthracite/65">Du Lundi au Vendredi — Consultations sur rendez-vous</p>
+              </div>
+            </div>
+
+            <!-- Langues -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sand flex items-center justify-center text-warm shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-anthracite/50 font-semibold">Langues parlées</p>
+                <p class="text-base font-medium text-anthracite mt-1">Arabe &amp; Français</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Plan d'accès (Google Maps Embed) -->
+          <div class="card p-3 overflow-hidden">
+            <div class="px-4 pt-3 pb-3 flex items-center justify-between">
+              <div>
+                <h4 class="text-xl text-anthracite">Plan d'accès</h4>
+                <p class="text-xs text-anthracite/60">Rue Agadir × Rue Mustapha El Maâni, Casablanca</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Intersection+Rue+Agadir+et+Rue+Mustapha+El+Maani+Casablanca"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-warm hover:underline inline-flex items-center gap-1"
+              >
+                Ouvrir Maps
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                </svg>
+              </a>
+            </div>
+            <div class="rounded-xl overflow-hidden border border-light-gray h-72 bg-sand">
+              <iframe
+                title="Plan d'accès Cabinet Maître Harrab Sâadia - Intersection Rue Agadir et Mustapha El Maâni Casablanca"
+                src="https://maps.google.com/maps?q=Rue%20Agadir%20Mustapha%20El%20Maani%20Casablanca&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulaire de contact -->
+        <div class="lg:col-span-7 reveal" style="transition-delay:120ms">
+          <div class="card p-7 md:p-10">
+            <div class="mb-7">
+              <h3 class="text-3xl text-anthracite">Demande de rendez-vous ou d'information</h3>
+              <p class="text-sm text-anthracite/65 mt-2">
+                Remplissez ce formulaire en décrivant brièvement la nature de votre demande. Vos informations sont strictement couvertes par la confidentialité.
+              </p>
+            </div>
+
+            <form id="contact-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="nom" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Nom &amp; Prénom <span class="text-warm">*</span></label>
+                  <input type="text" id="nom" name="nom" required placeholder="Votre nom complet" class="form-input text-sm" />
+                </div>
+                <div>
+                  <label for="telephone" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Téléphone <span class="text-warm">*</span></label>
+                  <input type="tel" id="telephone" name="telephone" required placeholder="Ex : 06 00 00 00 00" class="form-input text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Adresse e-mail</label>
+                  <input type="email" id="email" name="email" placeholder="votre@email.com" class="form-input text-sm" />
+                </div>
+                <div>
+                  <label for="langue" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Langue souhaitée</label>
+                  <select id="langue" name="langue" class="form-input text-sm">
+                    <option value="Français">Français</option>
+                    <option value="Arabe">Arabe (العربية)</option>
+                    <option value="Arabe & Français">Indifférent (Arabe / Français)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="domaine" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Domaine concerné <span class="text-warm">*</span></label>
+                  <select id="domaine" name="domaine" required class="form-input text-sm">
+                    <option value="">Sélectionnez un domaine…</option>
+                    <option value="Droit de la famille">Droit de la Famille (Divorce, Garde, Succession…)</option>
+                    <option value="Droit des affaires">Droit des Affaires &amp; Commercial</option>
+                    <option value="Droit pénal">Droit Pénal</option>
+                    <option value="Droit du travail">Droit du Travail &amp; Social</option>
+                    <option value="Droit immobilier et civil">Droit Immobilier &amp; Civil</option>
+                    <option value="Autre demande">Autre consultation juridique</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="creneau" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Créneau de rappel préféré (8h–17h)</label>
+                  <select id="creneau" name="creneau" class="form-input text-sm">
+                    <option value="Matin (08h00 - 12h30)">Matin (08h00 – 12h30)</option>
+                    <option value="Après-midi (13h30 - 17h00)">Après-midi (13h30 – 17h00)</option>
+                    <option value="Toute la journée (08h00 - 17h00)">Toute la journée (08h00 – 17h00)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-anthracite/80 mb-2">Objet de votre demande <span class="text-warm">*</span></label>
+                <textarea id="message" name="message" rows="5" required placeholder="Exposez succinctement votre situation ou l'objet de votre consultation..." class="form-input text-sm resize-y"></textarea>
+              </div>
+
+              <div class="flex items-start gap-3 pt-1">
+                <input type="checkbox" id="consentement" name="consentement" required class="mt-1 w-4 h-4 accent-[#2C2823] rounded border-light-gray cursor-pointer" />
+                <label for="consentement" class="text-xs text-anthracite/70 leading-relaxed cursor-pointer">
+                  J'accepte que les informations saisies soient utilisées uniquement par le Cabinet de Maître Harrab Sâadia afin de traiter ma demande de contact, conformément à la <a href="#mentions-legales" class="underline text-anthracite hover:text-warm">politique de confidentialité</a> (Loi n° 09-08).
+                </label>
+              </div>
+
+              <div id="form-feedback" class="hidden rounded-xl p-4 text-sm"></div>
+
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <p class="text-xs text-anthracite/55">
+                  <span class="text-warm">*</span> Champs obligatoires • Secret professionnel garanti
+                </p>
+                <button type="submit" class="btn-primary px-8 py-4 text-sm font-medium inline-flex items-center justify-center gap-2">
+                  <span>Envoyer ma demande</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. MENTIONS LÉGALES & CONFIDENTIALITÉ ==================== -->
+  <section id="mentions-legales" class="py-20 md:py-24 px-5 border-t border-light-gray bg-cream">
+    <div class="max-w-5xl mx-auto">
+      <div class="reveal text-center mb-12">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-warm mb-3">Informations réglementaires</p>
+        <h2 class="text-3xl md:text-4xl text-anthracite">Mentions légales &amp; Politique de confidentialité</h2>
+      </div>
+
+      <!-- Interactive Accordion / Tabs for clean readability -->
+      <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Mentions légales -->
+        <div class="card p-7 md:p-8">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-light-gray">
+            <div class="w-10 h-10 rounded-xl bg-sand flex items-center justify-center text-warm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl text-anthracite">Mentions légales</h3>
+          </div>
+
+          <div class="space-y-3.5 text-sm text-anthracite/75 leading-relaxed">
+            <p>
+              <strong class="text-anthracite">Éditeur du site :</strong> Cabinet de Maître Harrab Sâadia, Avocate inscrite au Barreau de Casablanca (Royaume du Maroc).
+            </p>
+            <p>
+              <strong class="text-anthracite">Adresse professionnelle :</strong> Intersection Rue Agadir et Rue Mustapha El Maâni, Casablanca, Maroc.
+            </p>
+            <p>
+              <strong class="text-anthracite">Téléphone :</strong> 06 02 91 99 66 — Horaires d'accueil : 08h00 à 17h00.
+            </p>
+            <p>
+              <strong class="text-anthracite">Réglementation professionnelle :</strong> Profession régie par le Dahir portant loi n° 1-08-101 promulguant la loi n° 28-08 organisant l'exercice de la profession d'avocat au Maroc et par le règlement intérieur du Barreau de Casablanca.
+            </p>
+            <p>
+              <strong class="text-anthracite">Portée des contenus :</strong> Les informations publiées sur ce site ont un caractère purement informatif et général. Elles ne sauraient en aucun cas constituer un acte de conseil juridique personnalisé ni engager la responsabilité du cabinet sans consultation préalable.
+            </p>
+          </div>
+        </div>
+
+        <!-- Confidentialité -->
+        <div class="card p-7 md:p-8">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-light-gray">
+            <div class="w-10 h-10 rounded-xl bg-sand flex items-center justify-center text-warm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl text-anthracite">Confidentialité &amp; Secret professionnel</h3>
+          </div>
+
+          <div class="space-y-3.5 text-sm text-anthracite/75 leading-relaxed">
+            <p>
+              <strong class="text-anthracite">Secret professionnel :</strong> Conformément à la déontologie de la profession d'avocat, l'ensemble des échanges, pièces et demandes adressés à Maître Harrab Sâadia est couvert par le secret professionnel le plus strict.
+            </p>
+            <p>
+              <strong class="text-anthracite">Protection des données personnelles (Loi n° 09-08) :</strong> Conformément à la loi marocaine n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel, les informations recueillies via le formulaire de contact sont exclusivement destinées au traitement de votre prise de rendez-vous.
+            </p>
+            <p>
+              <strong class="text-anthracite">Conservation &amp; Tiers :</strong> Aucune donnée personnelle n'est cédée, louée ou transmise à des tiers commerciaux. Les données sont conservées uniquement le temps nécessaire au suivi de votre demande.
+            </p>
+            <p>
+              <strong class="text-anthracite">Vos droits :</strong> Vous disposez d'un droit d'accès, de rectification et d'opposition aux données vous concernant, exerçable directement auprès du cabinet à l'adresse indiquée ci-contre ou par téléphone au 06 02 91 99 66.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-soft-black text-cream/65 py-14 px-5">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-cream flex items-center justify-center">
+            <svg class="w-5 h-5 text-soft-black" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7 0h14M5 7l7-2 7 2M5 7l-2.5 6a2.5 2.5 0 005 0L5 7zm14 0l-2.5 6a2.5 2.5 0 005 0L19 7z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand block text-2xl text-cream leading-none">Maître Harrab Sâadia</span>
+            <span class="block text-[11px] uppercase tracking-[0.2em] text-gold mt-1">Avocate au Barreau de Casablanca</span>
+          </div>
+        </div>
+        <p class="text-sm mt-5 leading-relaxed max-w-md text-cream/60">
+          30 ans d'expérience au service de vos droits dans le Grand Casablanca. Conseil juridique, rédaction d'actes et défense devant les tribunaux en arabe et en français.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <h4 class="text-cream text-lg mb-4">Navigation</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#accueil" class="hover:text-gold transition-colors">Accueil</a></li>
+          <li><a href="#cabinet" class="hover:text-gold transition-colors">Le Cabinet / L'Avocate</a></li>
+          <li><a href="#competences" class="hover:text-gold transition-colors">Domaines de compétence</a></li>
+          <li><a href="#contact" class="hover:text-gold transition-colors">Contact &amp; Plan d'accès</a></li>
+          <li><a href="#mentions-legales" class="hover:text-gold transition-colors">Mentions légales &amp; Confidentialité</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <h4 class="text-cream text-lg mb-4">Cabinet &amp; Horaires</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li class="text-cream/80">Intersection Rue Agadir et Rue Mustapha El Maâni, Casablanca</li>
+          <li>
+            <a href="tel:0602919966" class="text-gold hover:text-cream transition-colors font-medium">Tél : 06 02 91 99 66</a>
+          </li>
+          <li>Ouvert de 08h00 à 17h00 (Lun – Ven)</li>
+          <li>Langues : Arabe (العربية) &amp; Français</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-cream/15 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-cream/50">
+      <p>© <span id="current-year">2026</span> Cabinet Maître Harrab Sâadia — Avocate à Casablanca. Tous droits réservés.</p>
+      <div class="flex gap-6">
+        <a href="#mentions-legales" class="hover:text-cream transition-colors">Mentions légales</a>
+        <a href="#mentions-legales" class="hover:text-cream transition-colors">Confidentialité (Loi 09-08)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // Dynamic year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuPath = document.getElementById('menu-path');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      if (isOpen) {
+        mobileMenu.classList.add('hidden');
+        menuPath.setAttribute('d', 'M4 7h16M4 12h16M4 17h16');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      } else {
+        mobileMenu.classList.remove('hidden');
+        menuPath.setAttribute('d', 'M6 6l12 12M18 6L6 18');
+        menuBtn.setAttribute('aria-expanded', 'true');
+      }
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuPath.setAttribute('d', 'M4 7h16M4 12h16M4 17h16');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Reveal animations on scroll
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if (reduceMotion) {
+      revealElements.forEach((el) => el.classList.add('active'));
+    } else {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealElements.forEach((el) => observer.observe(el));
+    }
+
+    // Active navigation link highlight on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach((sec) => {
+        const top = sec.offsetTop - 130;
+        if (window.scrollY >= top) {
+          current = sec.getAttribute('id');
+        }
+      });
+      navLinks.forEach((link) => {
+        link.classList.remove('active-link');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active-link');
+        }
+      });
+    }, { passive: true });
+
+    // Contact form validation & confirmation message
+    const contactForm = document.getElementById('contact-form');
+    const feedbackBox = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const nom = document.getElementById('nom').value.trim();
+      const telephone = document.getElementById('telephone').value.trim();
+      const domaine = document.getElementById('domaine').value;
+      const message = document.getElementById('message').value.trim();
+      const consentement = document.getElementById('consentement').checked;
+
+      if (!nom || !telephone || !domaine || !message || !consentement) {
+        feedbackBox.className = 'rounded-xl p-4 text-sm bg-[#F9EAE6] border border-[#D98B7E] text-[#7A2E22]';
+        feedbackBox.textContent = 'Veuillez renseigner tous les champs obligatoires (*) et accepter la mention de confidentialité avant d\'envoyer votre demande.';
+        feedbackBox.classList.remove('hidden');
+        return;
+      }
+
+      feedbackBox.className = 'rounded-xl p-5 text-sm bg-[#EAF3EA] border border-[#7EAE7E] text-[#1F4A1F]';
+      feedbackBox.innerHTML = `
+        <p class="font-semibold text-base mb-1">Demande enregistrée — Merci ${nom.replace(/</g, '&lt;')}</p>
+        <p>Votre demande concernant le domaine <strong>${domaine}</strong> a bien été prise en compte. Le secrétariat du Cabinet de Maître Harrab Sâadia vous recontactera au <strong>${telephone.replace(/</g, '&lt;')}</strong> pendant nos horaires d'ouverture (08h00 – 17h00). Pour toute urgence, vous pouvez appeler directement le <a href="tel:0602919966" class="underline font-semibold">06 02 91 99 66</a>.</p>
+      `;
+      feedbackBox.classList.remove('hidden');
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
