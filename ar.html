@@ -8,7 +8,6 @@
   <title>الأستاذة حرّاب سعدية — محامية بهيئة الدار البيضاء</title>
 
   <meta name="description" content="الموقع الرسمي للأستاذة حرّاب سعدية، محامية بهيئة الدار البيضاء. للاستفسار والتواصل وطلب موعد للاستشارة.">
-
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#303236">
 
@@ -33,7 +32,7 @@
       font-family: 'Amiri', serif;
     }
 
-    h1, h2, h3, p, a, button, input, textarea {
+    h1, h2, h3, p, a, button, input, textarea, label {
       font-family: 'Amiri', serif;
     }
 
@@ -41,10 +40,28 @@
       direction: rtl;
     }
 
+    /* Sélecteur de langue : correction du clic */
     .language-switch {
-      display: flex;
-      gap: 12px;
+      display: flex !important;
+      flex-direction: row;
       align-items: center;
+      justify-content: center;
+      gap: 12px;
+      position: relative;
+      z-index: 9999;
+      pointer-events: auto;
+    }
+
+    .language-switch a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 10000;
+      pointer-events: auto;
+      cursor: pointer;
+      text-decoration: none;
+      padding: 8px 12px;
     }
 
     .hero {
@@ -94,127 +111,118 @@
 
 <main>
 
-<section class="hero" id="home">
-  <div class="container">
-    <p>مكتب الأستاذة</p>
+  <section class="hero" id="home">
+    <div class="container">
+      <p>مكتب الأستاذة</p>
+      <h1>حرّاب سعدية</h1>
+      <h2>محامية بهيئة الدار البيضاء</h2>
 
-    <h1>حرّاب سعدية</h1>
+      <p>
+        التزام مهني، إنصات واهتمام بكل ملف،
+        مع الحرص على مواكبة الموكلين بكل جدية ومسؤولية.
+      </p>
 
-    <h2>محامية بهيئة الدار البيضاء</h2>
+      <a href="#contact" class="btn">تواصلوا معنا</a>
+      <a href="#appointment" class="btn btn-outline">طلب موعد</a>
+    </div>
+  </section>
 
-    <p>
-      التزام مهني، إنصات واهتمام بكل ملف،
-      مع الحرص على مواكبة الموكلين بكل جدية ومسؤولية.
-    </p>
+  <section id="cabinet" class="section">
+    <div class="container">
+      <h2>المكتب</h2>
 
-    <a href="#contact" class="btn">
-      تواصلوا معنا
-    </a>
+      <p>
+        يضع مكتب الأستاذة حرّاب سعدية خبرته والتزامه المهني
+        رهن إشارة موكليه، مع الحرص على توفير المواكبة القانونية
+        والإنصات الجيد لكل حالة.
+      </p>
 
-    <a href="#appointment" class="btn btn-outline">
-      طلب موعد
-    </a>
-  </div>
-</section>
+      <p>
+        نؤمن بأهمية الثقة والشفافية والجدية في العلاقة
+        بين المحامي وموكليه.
+      </p>
+    </div>
+  </section>
 
-<section id="cabinet" class="section">
-  <div class="container">
-    <h2>المكتب</h2>
+  <section id="about" class="section">
+    <div class="container">
+      <h2>نبذة عن الأستاذة</h2>
 
-    <p>
-      يضع مكتب الأستاذة حرّاب سعدية خبرته والتزامه المهني
-      رهن إشارة موكليه، مع الحرص على توفير المواكبة القانونية
-      والإنصات الجيد لكل حالة.
-    </p>
+      <p>
+        الأستاذة حرّاب سعدية محامية بهيئة الدار البيضاء،
+        تضع التزامها المهني وخبرتها في خدمة موكليها،
+        مع الحرص على دراسة كل ملف بعناية وتقديم المواكبة المناسبة.
+      </p>
+    </div>
+  </section>
 
-    <p>
-      نؤمن بأهمية الثقة والشفافية والجدية في العلاقة
-      بين المحامي وموكليه.
-    </p>
-  </div>
-</section>
+  <section id="appointment" class="section">
+    <div class="container">
+      <h2>طلب موعد</h2>
 
-<section id="about" class="section">
-  <div class="container">
-    <h2>نبذة عن الأستاذة</h2>
+      <p>
+        يمكنكم التواصل مع المكتب لطلب موعد
+        أو الاستفسار عن إمكانية الاستشارة.
+      </p>
 
-    <p>
-      الأستاذة حرّاب سعدية محامية بهيئة الدار البيضاء،
-      تضع التزامها المهني وخبرتها في خدمة موكليها،
-      مع الحرص على دراسة كل ملف بعناية وتقديم المواكبة المناسبة.
-    </p>
-  </div>
-</section>
+      <form id="appointment-form">
+        <label for="name">الاسم الكامل</label>
+        <input id="name" name="name" type="text"
+               placeholder="أدخلوا الاسم الكامل" required>
 
-<section id="appointment" class="section">
-  <div class="container">
-    <h2>طلب موعد</h2>
+        <label for="phone">رقم الهاتف</label>
+        <input id="phone" name="phone" type="tel"
+               placeholder="أدخلوا رقم الهاتف" required>
 
-    <p>
-      يمكنكم التواصل مع المكتب لطلب موعد
-      أو الاستفسار عن إمكانية الاستشارة.
-    </p>
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" name="email" type="email"
+               placeholder="أدخلوا البريد الإلكتروني">
 
-    <form id="appointment-form">
-      <label for="name">الاسم الكامل</label>
-      <input id="name" name="name" type="text"
-             placeholder="أدخلوا الاسم الكامل" required>
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="5"
+                  placeholder="اكتبوا رسالتكم"></textarea>
 
-      <label for="phone">رقم الهاتف</label>
-      <input id="phone" name="phone" type="tel"
-             placeholder="أدخلوا رقم الهاتف" required>
+        <button type="submit" class="btn">
+          إرسال طلب الموعد
+        </button>
 
-      <label for="email">البريد الإلكتروني</label>
-      <input id="email" name="email" type="email"
-             placeholder="أدخلوا البريد الإلكتروني">
+        <p id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
 
-      <label for="message">الرسالة</label>
-      <textarea id="message" name="message" rows="5"
-                placeholder="اكتبوا رسالتكم"></textarea>
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>معلومات الاتصال</h2>
 
-      <button type="submit" class="btn">
-        إرسال طلب الموعد
-      </button>
+      <p>الأستاذة حرّاب سعدية</p>
+      <p>الدار البيضاء، المملكة المغربية</p>
 
-      <p id="form-status" role="status"></p>
-    </form>
-  </div>
-</section>
+      <p class="arabic-address">
+        العنوان: تقاطع شارع مصطفى المعاني وشارع أكادير،
+        الدار البيضاء.
+      </p>
 
-<section id="contact" class="section">
-  <div class="container">
-    <h2>معلومات الاتصال</h2>
+      <p>الهاتف: 0602919966</p>
 
-    <p>الأستاذة حرّاب سعدية</p>
+      <p>
+        البريد الإلكتروني:
+        يرجى إضافة البريد الإلكتروني الرسمي.
+      </p>
 
-    <p>الدار البيضاء، المملكة المغربية</p>
-
-    <p class="arabic-address">
-      العنوان: تقاطع شارع مصطفى المعاني وشارع أكادير،
-      الدار البيضاء.
-    </p>
-
-    <p>
-      الهاتف: <span>يرجى إضافة رقم الهاتف</span>
-    </p>
-
-    <p>
-      البريد الإلكتروني: <span>يرجى إضافة البريد الإلكتروني</span>
-    </p>
-
-    <a href="#" id="whatsapp-link" class="btn">
-      التواصل عبر واتساب
-    </a>
-  </div>
-</section>
+      <a href="#" id="whatsapp-link" class="btn">
+        التواصل عبر واتساب
+      </a>
+    </div>
+  </section>
 
 </main>
 
 <footer class="site-footer">
   <div class="container">
     <p>
-      © <span id="year"></span> مكتب الأستاذة حرّاب سعدية.
-      جميع الحقوق محفوظة.
+      © <span id="year"></span>
+      مكتب الأستاذة حرّاب سعدية. جميع الحقوق محفوظة.
     </p>
 
     <a href="privacy.html">سياسة الخصوصية</a>
@@ -223,15 +231,11 @@
 </footer>
 
 <script>
+  // Année automatique
   document.getElementById("year").textContent =
     new Date().getFullYear();
 
-  /*
-   * تهيئة نموذج طلب الموعد.
-   * لا يتم حفظ البيانات أو إرسالها إلى خادم.
-   * يجب ربط النموذج بخدمة آمنة قبل استعماله فعلياً.
-   */
-
+  // Formulaire de démonstration
   document.getElementById("appointment-form")
     .addEventListener("submit", function(event) {
       event.preventDefault();
@@ -240,26 +244,18 @@
         "هذا النموذج تجريبي. يرجى التواصل مع المكتب مباشرة.";
     });
 
-  /*
-   * أضف رقم واتساب بصيغة دولية بدون علامة +.
-   * مثال: 212600000000
-   */
+  // WhatsApp
+  // Numéro marocain au format international sans +
+  const WHATSAPP_NUMBER = "212602919966";
 
-  const WHATSAPP_NUMBER = "";
+  const whatsappLink =
+    document.getElementById("whatsapp-link");
 
-  const whatsappLink = document.getElementById("whatsapp-link");
+  whatsappLink.href =
+    "https://wa.me/" + WHATSAPP_NUMBER;
 
-  if (WHATSAPP_NUMBER) {
-    whatsappLink.href =
-      "https://wa.me/" + WHATSAPP_NUMBER;
-    whatsappLink.target = "_blank";
-    whatsappLink.rel = "noopener noreferrer";
-  } else {
-    whatsappLink.addEventListener("click", function(event) {
-      event.preventDefault();
-      alert("0602919966.");
-    });
-  }
+  whatsappLink.target = "_blank";
+  whatsappLink.rel = "noopener noreferrer";
 </script>
 
 </body>
