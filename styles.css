@@ -225,3 +225,7 @@ footer{background:var(--ink);color:#f6f3eec0;padding:6rem 0 2rem;font-size:.92re
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+body, .alt, section:not(.hero) {
+  background-color: var(--ivory) !important;
+}
