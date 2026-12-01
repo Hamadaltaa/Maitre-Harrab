@@ -69,7 +69,13 @@ footer{background:var(--ink);color:#f6f3eec0;padding:6rem 0 2rem;font-size:.92re
 
 /* Une entrée orchestrée : le nom se lève, l'arche se trace, les informations suivent. */
 .hero h1 span{animation:lift 1.3s var(--ease) both}.intro{animation:fade 1.1s .45s var(--ease) both}.facts{animation:fade 1.1s .75s var(--ease) both}
-.portal path{stroke-dasharray:1;animation:draw 2.6s .3s var(--ease) both}
+.portal path {
+  fill: url(#portal-gradient);
+  stroke: var(--champagne);
+  stroke-width: 1;
+  opacity: 0.15; /* Ajustez pour plus ou moins de visibilité */
+  vector-effect: non-scaling-stroke;
+}
 @keyframes lift{from{clip-path:inset(0 0 100% 0);transform:translateY(.35em)}to{clip-path:inset(-15% -5% -15% -5%);transform:none}}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
