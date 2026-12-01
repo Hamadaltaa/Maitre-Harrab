@@ -1,5 +1,5 @@
 /* Direction éditoriale : la typographie porte le site. Ivoire, brun nuit, un seul accent. */
-:root{--ivory:#F6F3EE;--white:#FCFBF9;--line:#1b141122;--ink:#1B1411;--bronze:#7A5934;--champagne:#D9C29A;--serif:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:Inter,system-ui,sans-serif;--ease:cubic-bezier(.16,.8,.18,1);--space:clamp(5rem,11vw,10rem);interpolate-size:allow-keywords}
+:root{--ivory:#F6F3EE;--white:#var(--ivory);--line:#1b141122;--ink:#1B1411;--bronze:#7A5934;--champagne:#D9C29A;--serif:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:Inter,system-ui,sans-serif;--ease:cubic-bezier(.16,.8,.18,1);--space:clamp(5rem,11vw,10rem);interpolate-size:allow-keywords}
 html:lang(ar){--serif:Amiri,'Noto Naskh Arabic',serif;--sans:Amiri,'Noto Naskh Arabic',serif;font-size:112%}
 [lang="ar"]:not(html){font-family:Amiri,'Noto Naskh Arabic',serif;--serif:Amiri,'Noto Naskh Arabic',serif;--sans:Amiri,'Noto Naskh Arabic',serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
