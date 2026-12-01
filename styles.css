@@ -221,14 +221,92 @@ html[dir="rtl"] .facts div:last-child {
 
 /* Masquer la topbar sur mobile */
 /* --- RESPONSIVE (Mobile) --- */
+
+/* --- ALIGNEMENT STRICT DU MENU MOBILE (DROITE / GAUCHE) --- */
 @media (max-width: 900px) {
   .nav .wrap {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: space-between;
-    flex-wrap: nowrap; /* Empêche de passer à la ligne */
     padding: 0 1rem;
+    min-height: 70px;
+    flex-wrap: nowrap;
   }
+
+  /* 1. Le Logo */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    /* On n'utilise plus flex: 1 ici pour ne pas étirer le logo */
+  }
+  .logo img {
+    display: block !important;
+    width: 32px;
+    height: 32px;
+  }
+  .logo strong {
+    font-size: 1.1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 2. Le conteneur Langue + Hamburger */
+  /* C'est cette règle qui pousse tout à droite (ou à gauche en RTL) */
+  .lang {
+    display: flex;
+    align-items: center;
+    margin-inline-start: auto; /* Pousse vers la droite en FR, vers la gauche en AR */
+    margin-inline-end: 0;
+    border: none;
+    padding: 0;
+    gap: 1rem; /* Espace entre FR et le hamburger */
+  }
+
+  /* 3. Le bouton Hamburger */
+  #menu-btn {
+    display: block !important;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: var(--ink);
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    line-height: 1;
+  }
+
+  /* Le menu déroulant (caché par défaut) */
+  #menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0; /* Prend toute la largeur, peu importe le sens */
+    width: 100%;
+    background: var(--ivory);
+    flex-direction: column;
+    padding: 1rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    z-index: 99;
+  }
+  
+  #menu.open {
+    display: flex;
+  }
+
+  #menu a {
+    padding: 1rem 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+  #menu a:last-child {
+    border-bottom: none;
+  }
+}
 
   /* Le logo et le texte prennent l'espace disponible */
   .logo {
